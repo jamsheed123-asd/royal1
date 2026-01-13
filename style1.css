@@ -1,0 +1,465 @@
+@import url('https://fonts.googleapis.com/css2?family=Jura:wght@300..700&display=swap');
+*{
+    margin: 0; padding: 0; box-sizing: border-box;
+}
+*{
+    font-family: "Jura", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+    
+}
+.outercontainer{
+    height: 100vh;
+    width: 100vw;
+    /* background-image: url(assets/bmw-m-series-seo-overview-ms-04.jpg); */
+    background-image: url(../RE_PICS/bullet-350-motorcycle.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    color: white;
+}
+.aboutcontainer{
+    height: 100vh;
+    width: 100vw;
+    /* background-image: url(assets/P90580559_highRes_the-bmw-330e-saloon-.jpg); */
+    background-image: url(../RE_PICS/bullet-350-motorcycle.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    color: white;
+}
+.div2{
+    height: 600px;
+    width: 100vw;
+    /* background-image: url(assets/D_NQ_NP_701994-MLA80836901326_122024-B.webp); */
+    background-image: url(../RE_PICS/classic.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    color: white;
+}
+.div3{
+    height: 600px;
+    width: 100vw;
+    /* background-image: url(assets/P90462492_highRes_the-new-bmw-3-series-scaled.jpg); */
+    background-image: url(../RE_PICS/continental-gt-homepage.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    color: white;
+    display: flex;
+}
+.div3 > * {
+    font-size: 50px;
+    display: flex;
+    align-items: center;
+    padding-left: 40px;
+    
+    
+}
+nav{
+    position: relative;
+    height: 100px;
+    width: 100vw;
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    z-index: 2;
+    background-color: rgba(44, 42, 42, 0.246);  
+}
+.dimbox{
+    height: 100vh;
+    width: 100vw;
+    position: absolute;
+    background-color:black;
+    opacity: 0.7;
+    top: 0px;
+    z-index: 1;
+}
+.links>a{
+    text-decoration: none;
+    color: white;
+}
+.links{
+    display: flex;
+    gap: 40px; 
+    font-size: x-large;
+}
+.logo{
+    display: flex;
+    font-size: 80px;
+}
+.logo img{
+    width: 170px;
+    height: 70px;
+}
+button{
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    background: none;
+    border-radius: 10px;
+    color: white;
+}
+.bmwb{
+    color: white;
+}
+.bmwm{
+    color: #1565C0;
+}
+.bmww{
+    color: red;
+}
+img{
+    height: 100px;
+    width: 180px;
+}
+.button1 a{
+    color: white;
+    text-decoration: none;
+}
+.div1{
+    height: 600px;
+    width: 100vw;
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 3;
+    color: white;
+    font-size: 80px;
+    padding: 40px;
+    /* text-decoration: underline 4px; */
+    
+    
+}
+.div1 p{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.button2{
+    padding: 10px;
+    font-size: 50px;
+    display: flex;
+}
+#div3button{
+    padding: 4px 4px 4px 4px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* border: none; */
+    padding-top: 330px;
+    /* text-decoration: underline; */
+    color: black;
+}
+.divindex2{
+    height: 500px;
+    width: 100vw;
+    /* background-image: url(assets/GKL_Web_Banner_3000_3000_new_3to1.webp); */
+    background-image: url(../RE_PICS/continental-gt-homepage.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+.divindex3{
+    height: 500px;
+    width: 100vw;
+    /* background-image: url(assets/x3-mobile-banner-image-1_3to1.webp); */
+    background-image: url(../RE_PICS/thunderbird.jpg);
+    /* background-position: center; */
+    background-size: cover;
+}
+.divindex4{
+    height: 500px;
+    width: 100vw;
+    /* background-image: url(assets/3000x3000_1-1_3to1.webp); */
+    background-image: url(../RE_PICS/classic\ \(111\).jpg);
+    /* border: 2px solid red; */
+    /* display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center; */
+    
+}
+ .index4inner{
+    height: 500px;
+    width: 600px;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+ }
+ .index2inner{
+    height: 500px;
+    width: 600px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+ }
+.divindex4 * {
+    color: white;
+    display: flex; 
+}
+ .index3inner{
+    height: 500px;
+    width: 600px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+ }
+ .divindex5{
+    height: 50px;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ }
+ .divindex6{
+    height: 300px;
+    width: 100vw;
+    /* border: 2px solid blue; */
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+ }
+.logos{
+    height: 200px;
+    width: 300px;
+    border: 2px solid;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    
+ }
+ .logos img{
+    margin:0px auto;
+    margin-top: 20px;
+ }
+ .logos p{
+    margin: 0px auto;
+    margin-top: 10px;
+    font-size: large;
+ }
+
+/* MODEL PAGE CSS */
+.onecontainer{
+    height: 600px;
+    width: 100vw;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding-left: 30px;
+    padding-top: 30px;
+    background-color: #F5F5F5;
+    /* overflow-x: scroll; */
+    flex-wrap: nowrap;
+}
+.item1{
+     height: 500px;
+    width: 400px;
+    border: 2px solid blue;
+}
+.item{
+    height: 500px;
+    width: 450px;
+    border: 2px solid #D1D1D1;
+    border-radius: 6px;
+    box-shadow: none;
+    background-color: #FFFFFF;
+    overflow-x: hidden;
+       
+}
+.item:hover{
+    box-shadow: 0px 0px 5px 5px rgba(0, 0, 0, 0.5);
+
+}
+/* .onecontainer .item1 img{
+    height: 320px;
+    width: 400px;
+    /* border: 2px solid red; */  
+/* } */ 
+.item1 img {
+    height: 350px;
+    width: 380px;
+    padding-left: 30px;
+    
+    
+    /* border: 2px solid red; */  
+}
+.item1 h2 {
+    font-weight: bold;
+    font-size: x-large;
+    padding-left: 10px;
+    text-decoration: underline;
+    /* color: #4A4A4A; */
+}
+.item1 p {
+    padding-left: 10px;
+   
+}
+.item2 img{
+    height: 320px;
+    width: 400px;
+}
+.item2 h2 {
+      font-weight: bold;
+    font-size: x-large;
+    padding-left: 10px;
+    text-decoration: underline;   
+}
+.item2 p {
+    padding-left: 10px;
+}
+.item3 img{
+    height: 320px;
+    width: 420px;
+    
+}
+.item3 h2 {
+      font-weight: bold;
+    font-size: x-large;
+    padding-left: 10px;
+    text-decoration: underline;   
+    /* color: #4A4A4A; */
+}
+.item3 p {
+    padding-left: 10px;
+}
+
+.item4 img{
+    height: 320px;
+    width: 400px;
+}
+.item4 h2 {
+      font-weight: bold;
+    font-size: x-large;
+    padding-left: 10px;
+    text-decoration: underline;   
+}
+.item4 p {
+    padding-left: 10px;
+}
+/* login Page CSS */
+/* form{
+    height: 200px;
+    width: 400px; 
+    background-color: #ba181b;
+    display: flex;
+    align-items: center; */
+   
+/* } */
+/* #formdiv{
+    dis
+    height: 100vh;
+    width: 500px; */
+    /* background-image: radial-gradient(#03045e, #0096c7); */
+    /* display: flex;
+    align-items: center;
+    justify-content: center; */
+/* } */
+.right-side{
+    height: 100vh;
+    width: 100vw;
+    
+}
+.formouter{
+    height: 100vh;
+    width: 100vw;
+    display: grid;
+    grid-template-columns: 40% 60%;
+    grid-template-rows: 200px;
+
+
+}
+.part{
+    border: 2px solid red;
+}
+.logincontainer{
+    
+    height: 100vh;
+    width: 100vw;
+    /* background-image: url(assets/bmw-m-series-seo-overview-ms-04.jpg); */
+    background-image: url(../RE_PICS/bullet-350-motorcycle.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    color: white;
+    display: flex;
+    justify-content: center;
+    
+}
+.logbox{
+    position: absolute;
+    width: 450px;
+    height: 300px;
+    background-color:rgba(95, 158, 160,0.9);
+    /* margin: 20px 500px; */
+    border: 2px solid beige;
+    border-radius: 10px;
+    margin-top: 150PX;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    /* margin-left: 40px; */
+}
+.logbox h3{
+    margin-left: 10px;
+    font-size: 30px;
+}
+.logbox p{
+    margin-left: 20px;
+    font-size: 15px;
+}
+.logbox button{
+    width: 100%;
+    margin-left: 30px;
+    background-color: orangered;
+    cursor: pointer;
+}
+.logbox button:hover{
+    background-color: aqua;
+    font-size: 25px;
+}
+input::placeholder{
+    color: blue;
+    margin-left: 10px;
+}
+input[type='number']{
+    width: 290px;
+    height: 40px;
+    margin-left: 20px;
+    border-radius: 5px;
+    border-radius: none;
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+}
+.div123{
+    color: white;
+    position: relative;
+    z-index: 3;
+}
+.conbox{
+    width: 500px;
+    margin: 0px auto;
+}
